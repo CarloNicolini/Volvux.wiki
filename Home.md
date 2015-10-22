@@ -1,16 +1,20 @@
 # Wiki per Volux
-# FATTO
-1. Installato Visual Studio 2013 Community per avere i link a Qt5.5 (linkano a msvc2012)
-2. Visual Studio 2010 non compila correttamente FreeGLUT, abbandonarlo.
+# THINGS DONE
+1. Installed Visual Studio 2013 Community to correctly link Qt5.5 (msvc2012)
+2. Visual Studio 2010 doesn't compile correctly FreeGLUT, abandoned.
 
 # TODOLIST
 1. Detect the source file where **unaligned assert** comes http://eigen.tuxfamily.org/dox/group__TopicUnalignedArrayAssert.html and try to fix it moving member variables to pointers initialized in the **.cpp**.
-2. Compilare su OSX con clang.
+    Avviene nella funzione `VolumetricSurfaceIntersection.cpp:109` e viene prodotto a sua volta nella `VolumetricExpWidget::initializeGL`.
+
 3. Include ALP and SMI on Win32 to compile correctly.
 4. Redesign the UI
 5. Reinclude BalanceFactor but possibly without boost dependencies (remove boost and its functors for the special DeBrujin randomization procedure).
 
 
 # TODOLIST WINDOWS
-1. Fixare dipendenze da Qt5, capire il motivo di `Application failed to start because it could not find or load the QT platform plugin “windows”` http://stackoverflow.com/questions/21268558/application-failed-to-start-because-it-could-not-find-or-load-the-qt-platform-pl
+1. Fixare dipendenze da Qt5, capire il motivo di `Application failed to start because it could not find or load the QT platform plugin “windows”` http://stackoverflow.com/questions/21268558/application-failed-to-start-because-it-could-not-find-or-load-the-qt-platform-pl.
+
+# TIPS:
+1. Includere nella cartella `build/Debug` la copia di `platforms` che si trova in `C:\Qt\5.5\msvc2012` che contiene le `qwindows.dll` ed altre sminchionate del genere.
 
