@@ -10,6 +10,7 @@
 
 
 OLD
+
 1. Detect the source file where **unaligned assert** comes http://eigen.tuxfamily.org/dox/group__TopicUnalignedArrayAssert.html and try to fix it moving member variables to pointers initialized in the **.cpp**.
     Avviene nella funzione `VolumetricSurfaceIntersection.cpp:109` e viene prodotto a sua volta nella `VolumetricExpWidget::initializeGL`.
 
