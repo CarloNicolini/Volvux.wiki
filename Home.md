@@ -4,6 +4,12 @@
 2. Visual Studio 2010 doesn't compile correctly FreeGLUT, abandoned.
 
 # TODOLIST
+1) Implement correctly the back button for the Calibration Widget, so that it stops the projection.
+2) Include SMI
+3) Change ui of VolvuxMainWindow in order to adapt it to the new ui
+
+
+OLD
 1. Detect the source file where **unaligned assert** comes http://eigen.tuxfamily.org/dox/group__TopicUnalignedArrayAssert.html and try to fix it moving member variables to pointers initialized in the **.cpp**.
     Avviene nella funzione `VolumetricSurfaceIntersection.cpp:109` e viene prodotto a sua volta nella `VolumetricExpWidget::initializeGL`.
 
