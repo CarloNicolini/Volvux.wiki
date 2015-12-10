@@ -2,6 +2,7 @@
 # THINGS DONE
 1. Installed Visual Studio 2013 Community to correctly link Qt5.5 (msvc2012)
 2. Visual Studio 2010 doesn't compile correctly FreeGLUT, abandoned.
+3. Fixed error MSB8031
 
 # TODOLIST
 1. Implement correctly the back button for the Calibration Widget, so that it stops the projection.
