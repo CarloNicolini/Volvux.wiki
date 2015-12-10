@@ -26,15 +26,3 @@ OLD
 
 # TIPS:
 1. Includere nella cartella `build/Debug` la copia di `platforms` che si trova in `C:\Qt\5.5\msvc2012` che contiene le `qwindows.dll` ed altre sminchionate del genere.
-
-# BUILDING WITH VISUAL STUDIO 2013 - Common errors and how to fix them
-
-1. If you get the error: `Error	1	error MSB8031: Building an MFC project for a non-Unicode character set is deprecated. You must change the project property to Unicode or download an additional library. See http://go.microsoft.com/fwlink/p/?LinkId=286820 for more information.` You can fix it clicking on the properties of your project (ALT+Enter) -> `Configuration Properties -> General -> Project Defaults -> Character Set`  and change it to `Use Unicode Character Set`
-
-2. If after building `freeglut.dll is missing`, go to freeglut -> `Properties -> Configuration Properties -> General -> Output Directory` and change it to your main project debug folder.
-
-3. If you get the error `This application failed to start because it could not find or load the Qt Platform plugin Windows` copy/paste the platform folder that you find in `Qt/yourVersionofQt/yourCompiler/plugins/platforms` into your building folder.
-
-4. If you get the error `Error	14	error LNK1107: invalid or corrupt file: cannot read at 0x2C8 \libs\drivers\SMI\IntegMotorInterface.dll` go to volvux -> `Properties -> Configuration Properties -> Linker -> Input -> Additional Dependencies` click `Edit` and delete `..\..\libs\drivers\SMI\IntegMotorInterface.dll`
-
-
