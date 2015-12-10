@@ -33,3 +33,6 @@ OLD
 
 3. If you get the error `This application failed to start because it could not find or load the Qt Platform plugin Windows` copy/paste the platform folder that you find in `Qt/yourVersionofQt/yourCompiler/plugins/platforms` into your building folder.
 
+4. If you get the error `Error	14	error LNK1107: invalid or corrupt file: cannot read at 0x2C8 \libs\drivers\SMI\IntegMotorInterface.dll` go to volvux -> `Properties -> Configuration Properties -> Linker -> Input -> Additional Dependencies` click `Edit` and delete `..\..\libs\drivers\SMI\IntegMotorInterface.dll`
+
+
