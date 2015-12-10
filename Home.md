@@ -22,6 +22,7 @@ OLD
 
 # TODOLIST WINDOWS
 1. Fixare dipendenze da Qt5, capire il motivo di `Application failed to start because it could not find or load the QT platform plugin “windows”` http://stackoverflow.com/questions/21268558/application-failed-to-start-because-it-could-not-find-or-load-the-qt-platform-pl.
+2. To fix the `freeglut.dll missing` check http://stackoverflow.com/questions/7747857/in-cmake-how-do-i-work-around-the-debug-and-release-directories-visual-studio-2
 
 # TIPS:
 1. Includere nella cartella `build/Debug` la copia di `platforms` che si trova in `C:\Qt\5.5\msvc2012` che contiene le `qwindows.dll` ed altre sminchionate del genere.
